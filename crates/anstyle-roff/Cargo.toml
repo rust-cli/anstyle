@@ -1,6 +1,6 @@
 [package]
 name = "anstyle-roff"
-version = "1.0.0"
+version = "1.0.1"
 description = "Adapt between anstyle and roff"
 categories = ["command-line-interface"]
 keywords = ["ansi", "terminal", "roff"]

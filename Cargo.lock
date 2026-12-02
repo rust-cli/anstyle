@@ -43,13 +43,13 @@ dependencies = [
 
 [[package]]
 name = "anstream"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
- "anstyle 1.0.14",
- "anstyle-parse 1.0.0",
- "anstyle-query 1.1.5",
- "anstyle-wincon 3.0.11",
- "colorchoice 1.0.5",
+ "anstyle 1.0.15",
+ "anstyle-parse 1.0.1",
+ "anstyle-query 1.1.6",
+ "anstyle-wincon 3.0.12",
+ "colorchoice 1.0.6",
  "divan",
  "is_terminal_polyfill",
  "lexopt",
@@ -67,7 +67,7 @@ checksum = "5192cca8006f1fd4f7237516f40fa183bb07f8fbdfedaa0036de5ea9b0b45e78"
 
 [[package]]
 name = "anstyle"
-version = "1.0.14"
+version = "1.0.15"
 dependencies = [
  "lexopt",
  "snapbox",
@@ -75,30 +75,30 @@ dependencies = [
 
 [[package]]
 name = "anstyle-ansi-term"
-version = "1.0.5"
+version = "1.0.6"
 dependencies = [
  "ansi_term",
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
 ]
 
 [[package]]
 name = "anstyle-crossterm"
-version = "4.0.3"
+version = "4.0.4"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "crossterm",
 ]
 
 [[package]]
 name = "anstyle-git"
-version = "1.1.5"
+version = "1.1.6"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
 ]
 
 [[package]]
 name = "anstyle-hyperlink"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "libc",
  "percent-encoding",
@@ -107,23 +107,23 @@ dependencies = [
 
 [[package]]
 name = "anstyle-lossy"
-version = "1.1.5"
+version = "1.1.6"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
 ]
 
 [[package]]
 name = "anstyle-ls"
-version = "1.0.6"
+version = "1.0.7"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
 ]
 
 [[package]]
 name = "anstyle-owo-colors"
-version = "2.0.5"
+version = "2.0.6"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "owo-colors",
 ]
 
@@ -138,7 +138,7 @@ dependencies = [
 
 [[package]]
 name = "anstyle-parse"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "arrayvec",
  "codegenrs",
@@ -167,16 +167,16 @@ dependencies = [
 
 [[package]]
 name = "anstyle-query"
-version = "1.1.5"
+version = "1.1.6"
 dependencies = [
  "windows-sys 0.60.2",
 ]
 
 [[package]]
 name = "anstyle-roff"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "anstyle-lossy",
  "cansi",
  "roff",
@@ -185,12 +185,12 @@ dependencies = [
 
 [[package]]
 name = "anstyle-svg"
-version = "1.1.1"
+version = "1.1.2"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "anstyle-hyperlink",
  "anstyle-lossy",
- "anstyle-parse 1.0.0",
+ "anstyle-parse 1.0.1",
  "html-escape",
  "proptest",
  "snapbox",
@@ -199,9 +199,9 @@ dependencies = [
 
 [[package]]
 name = "anstyle-syntect"
-version = "1.0.5"
+version = "1.0.6"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "same-file",
  "syntect",
  "thiserror",
@@ -209,9 +209,9 @@ dependencies = [
 
 [[package]]
 name = "anstyle-termcolor"
-version = "1.1.5"
+version = "1.1.6"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "termcolor",
 ]
 
@@ -238,9 +238,9 @@ dependencies = [
 
 [[package]]
 name = "anstyle-wincon"
-version = "3.0.11"
+version = "3.0.12"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "lexopt",
  "once_cell_polyfill",
  "windows-sys 0.60.2",
@@ -248,9 +248,9 @@ dependencies = [
 
 [[package]]
 name = "anstyle-yansi"
-version = "2.0.4"
+version = "2.0.5"
 dependencies = [
- "anstyle 1.0.14",
+ "anstyle 1.0.15",
  "yansi",
 ]
 
@@ -366,15 +366,15 @@ checksum = "b05b61dc5112cbb17e4b6cd61790d9845d13888356391624cbe7e41efeac1e75"
 
 [[package]]
 name = "colorchoice"
-version = "1.0.5"
+version = "1.0.6"
 
 [[package]]
 name = "colorchoice-clap"
-version = "1.0.8"
+version = "1.0.9"
 dependencies = [
- "anstream 1.0.0",
+ "anstream 1.0.1",
  "clap",
- "colorchoice 1.0.5",
+ "colorchoice 1.0.6",
  "owo-colors",
 ]
 

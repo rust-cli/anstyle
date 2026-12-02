@@ -1,6 +1,6 @@
 [package]
 name = "anstyle-syntect"
-version = "1.0.5"
+version = "1.0.6"
 description = "Adapt between syntect and anstyle"
 categories = ["command-line-interface"]
 keywords = ["ansi", "terminal", "color", "syntect"]

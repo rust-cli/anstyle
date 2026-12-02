@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
 
+## [1.1.6] - 2026-12-02
+
 ## [1.1.5] - 2026-03-13
 
 ## [1.1.4] - 2025-06-04
@@ -56,7 +58,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [0.1.1] - 2022-05-18
 
 <!-- next-url -->
-[Unreleased]: https://github.com/rust-cli/anstyle/compare/anstyle-termcolor-v1.1.5...HEAD
+[Unreleased]: https://github.com/rust-cli/anstyle.git/compare/anstyle-termcolor-v1.1.6...HEAD
+[1.1.6]: https://github.com/rust-cli/anstyle/compare/anstyle-termcolor-v1.1.5...anstyle-termcolor-v1.1.6
 [1.1.5]: https://github.com/rust-cli/anstyle/compare/anstyle-termcolor-v1.1.4...anstyle-termcolor-v1.1.5
 [1.1.4]: https://github.com/rust-cli/anstyle/compare/anstyle-termcolor-v1.1.3...anstyle-termcolor-v1.1.4
 [1.1.3]: https://github.com/rust-cli/anstyle/compare/anstyle-termcolor-v1.1.2...anstyle-termcolor-v1.1.3

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
 
+## [1.0.7] - 2026-12-02
+
 ## [1.0.6] - 2026-03-13
 
 ## [1.0.5] - 2025-06-04
@@ -42,7 +44,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [0.1.1] - 2022-10-07
 
 <!-- next-url -->
-[Unreleased]: https://github.com/rust-cli/anstyle/compare/anstyle-ls-v1.0.6...HEAD
+[Unreleased]: https://github.com/rust-cli/anstyle.git/compare/anstyle-ls-v1.0.7...HEAD
+[1.0.7]: https://github.com/rust-cli/anstyle/compare/anstyle-ls-v1.0.6...anstyle-ls-v1.0.7
 [1.0.6]: https://github.com/rust-cli/anstyle/compare/anstyle-ls-v1.0.5...anstyle-ls-v1.0.6
 [1.0.5]: https://github.com/rust-cli/anstyle/compare/anstyle-ls-v1.0.4...anstyle-ls-v1.0.5
 [1.0.4]: https://github.com/rust-cli/anstyle/compare/anstyle-ls-v1.0.3...anstyle-ls-v1.0.4

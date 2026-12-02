@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
 
+## [3.0.12] - 2026-12-02
+
 ### Internal
 
 - Dependency update
@@ -131,7 +133,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [0.0.1] - 2023-03-07
 
 <!-- next-url -->
-[Unreleased]: https://github.com/rust-cli/anstyle/compare/anstyle-wincon-v3.0.11...HEAD
+[Unreleased]: https://github.com/rust-cli/anstyle.git/compare/anstyle-wincon-v3.0.12...HEAD
+[3.0.12]: https://github.com/rust-cli/anstyle/compare/anstyle-wincon-v3.0.11...anstyle-wincon-v3.0.12
 [3.0.11]: https://github.com/rust-cli/anstyle/compare/anstyle-wincon-v3.0.10...anstyle-wincon-v3.0.11
 [3.0.10]: https://github.com/rust-cli/anstyle/compare/anstyle-wincon-v3.0.9...anstyle-wincon-v3.0.10
 [3.0.9]: https://github.com/rust-cli/anstyle/compare/anstyle-wincon-v3.0.8...anstyle-wincon-v3.0.9
