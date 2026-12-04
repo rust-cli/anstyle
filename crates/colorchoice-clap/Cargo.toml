@@ -28,7 +28,7 @@ colorchoice = { version = "1.0.0", path = "../colorchoice", default-features = f
 clap = { version = "4.3.24", default-features = false, features = ["std", "derive", "color"] }
 
 [dev-dependencies]
-anstream = { path = "../anstream" }
+anstream = { version = "1.0.0", path = "../anstream" }
 clap = "4.3.24"
 owo-colors = "4.0.0"
 
