@@ -186,6 +186,24 @@ fn gen_osc_max_params() -> (Vec<u8>, Dispatcher) {
 
 advance!(advance_osc_max_params, gen_osc_max_params);
 
+fn gen_osc_mixed_params() -> (Vec<u8>, Dispatcher) {
+    let input = b"\x1b];a;;bc;\x07".to_vec();
+    let expected = start()
+        + Sequence::Osc(
+            vec![
+                vec![],
+                b"a".to_vec(),
+                vec![],
+                b"bc".to_vec(),
+                vec![],
+            ],
+            true,
+        );
+    (input, expected)
+}
+
+advance!(advance_osc_mixed_params, gen_osc_mixed_params);
+
 fn gen_osc_bell_terminated() -> (Vec<u8>, Dispatcher) {
     let input = b"\x1b]11;ff/00/ff\x07".to_vec();
     let expected = start()
