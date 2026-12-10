@@ -122,7 +122,12 @@ fn next_str<'s>(bytes: &mut &'s [u8], state: &mut State) -> Option<&'s str> {
     });
     let (_, next) = bytes.split_at(offset.unwrap_or(bytes.len()));
     *bytes = next;
-    *state = State::Ground;
+    // Only reset when the scan stopped at a printable byte. If the chunk ended
+    // in the middle of an escape sequence, the parser state has to carry over
+    // to the next chunk, as it already does in `next_bytes`.
+    if offset.is_some() {
+        *state = State::Ground;
+    }
 
     let offset = bytes.iter().copied().position(|b| {
         let (_next_state, action) = state_change(State::Ground, b);
@@ -370,6 +375,46 @@ fn is_printable_bytes(action: Action, byte: u8) -> bool {
 mod test {
     use super::*;
     use proptest::prelude::*;
+
+    #[test]
+    fn strip_str_keeps_state_between_chunks() {
+        // An escape sequence split across two chunks used to be printed as
+        // text because the state was reset to `Ground` after the first chunk.
+        let mut strip = StripStr::new();
+        assert_eq!(strip.strip_next("\x1b[").next(), None);
+        assert_eq!(strip.strip_next("38;5;1mfoo").next(), Some("foo"));
+    }
+
+    #[test]
+    fn strip_str_split_at_every_boundary() {
+        let cases = [
+            "\x1b[38;5;1mfoo\x1b[0m",
+            "\x1b[1;31mred\x1b[m bar",
+            "plain",
+            "\x1b]0;title\x07text",
+            "a\x1b[2Kb",
+            "\x1b[38;5;1m中\x1b[0m",
+            "\x1b[",
+            "",
+        ];
+        for input in cases {
+            let expected = strip_str(input).to_string();
+            for split in input
+                .char_indices()
+                .map(|(i, _)| i)
+                .chain(std::iter::once(input.len()))
+            {
+                let mut strip = StripStr::new();
+                let mut actual = String::new();
+                for chunk in [&input[..split], &input[split..]] {
+                    for printable in strip.strip_next(chunk) {
+                        actual.push_str(printable);
+                    }
+                }
+                assert_eq!(actual, expected, "input {input:?} split at {split}");
+            }
+        }
+    }
 
     /// Model based off full parser
     fn parser_strip(bytes: &[u8]) -> String {
